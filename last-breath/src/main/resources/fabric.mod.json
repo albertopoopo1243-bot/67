@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "last_breath",
+  "version": "1.0.0",
+  "name": "Last Breath",
+  "description": "After you die, haunt the spot as an invisible flying ghost for 3 seconds.",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.mods.breath.LastBreath"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" },
+  "suggests": { "voicechat": "*" }
+}

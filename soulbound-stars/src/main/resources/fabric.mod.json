@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "soulbound_stars",
+  "version": "1.0.0",
+  "name": "Soulbound Stars",
+  "description": "Star up to 3 items so you keep them when you die.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.mods.stars.SoulboundStars"],
+    "client": ["dev.mods.stars.SoulboundStarsClient"]
+  },
+  "mixins": ["soulbound_stars.mixins.json"],
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
